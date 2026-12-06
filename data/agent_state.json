@@ -208,6 +208,18 @@
       "completed": [],
       "failed": [],
       "finished_at": "2026-12-05T02:13:06.384783+00:00"
+    },
+    {
+      "id": "06edf7b1-640b-4360-9439-74d719cbb355",
+      "day": "2026-12-06",
+      "started_at": "2026-12-06T02:13:02.582561+00:00",
+      "allocated_seconds": 2519,
+      "allocations": {
+        "2026-12-06": 2519
+      },
+      "status": "reserved",
+      "completed": [],
+      "failed": []
     }
   ]
 }
