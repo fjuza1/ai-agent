@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T02:13:36Z",
+  "updated_at": "2026-12-10T02:16:47Z",
   "active": {
     "name": "Cozy Nordic Holiday",
     "bg_primary": "#F8F5EF",
@@ -123,7 +123,7 @@
   "trend": {
     "signal_status": "feed_unavailable",
     "provider": "curated-preset",
-    "observed_at": "2026-12-09T02:13:36Z",
+    "observed_at": "2026-12-10T02:16:47Z",
     "summary": "No configured public trend feed; applied the highest-scoring validated preset.",
     "sources": [],
     "observations": []
