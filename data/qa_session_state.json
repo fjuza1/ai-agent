@@ -1033,6 +1033,12 @@
   "content_fingerprint": "02a8c17a6381cf8e66feffb3b24dd912b87436075394b83d30f4ec5dfa7c719d",
   "pipeline_failures": [
     {
+      "at": "2026-12-13T02:17:08Z",
+      "stage": "verify",
+      "detail": "scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched.",
+      "run_url": "https://github.com/fjuza1/ai-agent/actions/runs/49055399036"
+    },
+    {
       "at": "2026-12-12T02:16:26Z",
       "stage": "verify",
       "detail": "scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched.",
@@ -1145,12 +1151,6 @@
       "stage": "verify",
       "detail": "scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched.",
       "run_url": "https://github.com/fjuza1/ai-agent/actions/runs/45310712443"
-    },
-    {
-      "at": "2026-11-23T02:15:59Z",
-      "stage": "verify",
-      "detail": "scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched.",
-      "run_url": "https://github.com/fjuza1/ai-agent/actions/runs/45099040392"
     }
   ]
 }
