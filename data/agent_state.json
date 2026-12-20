@@ -399,9 +399,10 @@
       "allocations": {
         "2026-12-20": 2519
       },
-      "status": "reserved",
+      "status": "completed",
       "completed": [],
-      "failed": []
+      "failed": [],
+      "finished_at": "2026-12-20T02:11:25.739960+00:00"
     }
   ]
 }
