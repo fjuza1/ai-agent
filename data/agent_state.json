@@ -403,6 +403,18 @@
       "completed": [],
       "failed": [],
       "finished_at": "2026-12-20T02:11:25.739960+00:00"
+    },
+    {
+      "id": "683c0bc1-26ab-4109-bdb5-5b53408340a1",
+      "day": "2026-12-21",
+      "started_at": "2026-12-21T02:12:49.007369+00:00",
+      "allocated_seconds": 2519,
+      "allocations": {
+        "2026-12-21": 2519
+      },
+      "status": "reserved",
+      "completed": [],
+      "failed": []
     }
   ]
 }
