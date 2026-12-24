@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "session_id": "f0985d71-fd80-4b42-bbd8-32115d6f004b",
-  "session_count": 36,
-  "last_run_timestamp": "2026-12-23T02:11:54Z",
+  "session_id": "4ba1b084-985c-4fb3-a997-226845f0b446",
+  "session_count": 37,
+  "last_run_timestamp": "2026-12-24T02:11:39Z",
   "scanned_file_hashes": {
     ".github/workflows/daily-agent-fleet.yml": "8f346dc15d9915b585a2120eb4a24204ac20c4965d4d797625ce70f4a513ab5c",
     ".github/workflows/send-product-alerts.yml": "57167f0d28e1a83712f8812662518b491ee5de305a7948223c2a09bf489b3b7a",
     ".github/workflows/seo-gate.yml": "c8f0128b00dc2abb372fab65e6b347dc513c5d6176875891119e8366e7f997c9",
-    "agents/browser_key_collector.py": "c12a339af78ac0e9cf183a6d972913716f0ee42d7c704d95abc7cce5218befda",
+    "agents/browser_key_collector.py": "02e821a0514dbc1397d0f6e2ac5f1dcbd80bd85321923632cc931ba8eb09f555",
     "agents/bug_hunter_agent.py": "e770abaf331fe035fcd8d305bc6234d7fe4349ecef2de97287acfd4fe896796a",
     "agents/daily_catalog_linker.py": "f8891f17abce59f55dfcab3c1860fa7829d62c2b9c1c8a99625a2788a93c846a",
     "agents/daily_trend_ui_agent.py": "49fea5e91298b47b913b2c108cd80d4e33b04764bfb75c38ef77732e031d3334",
@@ -143,10 +143,10 @@
     "apps/usa-christmas-supplements/tsconfig.json": "2c34b7760b6f585b2a71d1945fac0d65b228c236065b4917bedfa4c7def9fb1c",
     "data/agent_drafts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "data/agent_queue.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "data/agent_state.json": "7ed8e2dd4e46f3ed6de962e354a84ed1a565946b0b4b277d8fb589d6b5e12ca5",
+    "data/agent_state.json": "ef7739b9449b1ac60e3c81aef1dd9b84a62ebf9e2d3b9e78bcb5f53d82041939",
     "data/cost_ledger.json": "a637463229069202649b39db680253078d5658381e04a8e01752e054faf18cb6",
-    "data/daily_featured.json": "84c10e712753aacfeec6e864c77e699971456afeca995883a14d82dc54a3edce",
-    "data/daily_visual_theme.json": "79456e68aa230586fe245f983bb6cada8653aedaa7c1f3635f4149c2ea48b837",
+    "data/daily_featured.json": "a140aa801a3825ff7f61a9b34faec39c83d895cbfdfc5ae1467823d992c15562",
+    "data/daily_visual_theme.json": "29d50e42c59b90b37ce96b79f9f556fa174d326157275ec05593338912d9cec4",
     "data/legacy_stickers_catalog.json": "bccb440984d8867035106cfa8ba8011f278d9f950a491477bd0a612f10095d66",
     "data/product_candidate_drafts.json": "df04acd600c74a544efca444d7ea412e9370d4d01312d1cc47973cc59601201c",
     "data/sticker_drops.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -171,7 +171,7 @@
     "scripts/generate_50_stickers.py": "43272d4ed380a1ad9aca5e570b622877bef9f7c25bc993af8e32b420287405bd",
     "scripts/ingest-products.mjs": "058825b8138f24a9fcbdf27279a8e554c7ab141a18bc82274ca3b55dcf208c15",
     "scripts/verify_zero_mistakes.mjs": "b20f03a9ea80ada54a0a09a1d7700dfa73ea4d3851162337edc436c89e12954e",
-    "tests/test_browser_key_collector.py": "d431a86595b8e3ea20665aea582d21e0894ecbf82e591c9b642bae51cfbcf697",
+    "tests/test_browser_key_collector.py": "7dce32e6f2a5360f4314106f9512cefaa0260f4250dd2da5e9822776bf7e0af4",
     "tests/test_bug_hunter.py": "e0353282140ce52c72118f94cea9c44be21afd00d08d36463e58b6c7e518a308",
     "tests/test_catalog_linker.py": "59f583dcf49d941af8b38c93e3e0648df0ff9633aec1a9ce57be24a917777f20",
     "tests/test_daily_theme_agent.py": "47db8a21367b5399a0b5c65fb4a9920189961d9969f74af1a8f0eb2551e74cff",
@@ -191,7 +191,7 @@
     "tsc": {
       "status": "FAIL",
       "detail": "3 project(s), 2 error(s)",
-      "timestamp": "2026-12-23T02:11:54Z"
+      "timestamp": "2026-12-24T02:11:39Z"
     },
     "prisma": {
       "status": "PASS",
@@ -201,7 +201,7 @@
     "py_compile": {
       "status": "PASS",
       "detail": "10 file(s)",
-      "timestamp": "2026-11-21T02:12:56Z"
+      "timestamp": "2026-12-24T02:11:39Z"
     }
   },
   "llm": {
@@ -275,7 +275,7 @@
       "status": "OPEN",
       "first_seen": "2026-11-21T02:12:56Z",
       "first_session": "487315bc-f01e-45a8-895e-2bb09eaa376d",
-      "last_seen": "2026-12-23T02:11:54Z"
+      "last_seen": "2026-12-24T02:11:39Z"
     },
     {
       "rule": "BUILD-UNRESOLVED-IMPORT",
@@ -309,7 +309,7 @@
       "status": "OPEN",
       "first_seen": "2026-11-21T02:12:56Z",
       "first_session": "487315bc-f01e-45a8-895e-2bb09eaa376d",
-      "last_seen": "2026-12-23T02:11:54Z"
+      "last_seen": "2026-12-24T02:11:39Z"
     },
     {
       "rule": "BUILD-UNRESOLVED-IMPORT",
@@ -350,7 +350,7 @@
       "severity": "MEDIUM",
       "category": "Python Async/Budget Guardrails",
       "file": "agents/browser_key_collector.py",
-      "line": 287,
+      "line": 255,
       "title": "Blocking call `input()` inside `async def inspect_dashboard`",
       "detail": "The call blocks the event loop, stalling every other worker coroutine (a 1000-agent fleet stops making progress and can miss its runtime deadline). Use `await asyncio.to_thread(...)` or an async client.",
       "snippet": "input(\"Press Enter after completing login/2FA in Chrome...\")",
@@ -360,7 +360,7 @@
       "status": "OPEN",
       "first_seen": "2026-11-21T02:12:56Z",
       "first_session": "487315bc-f01e-45a8-895e-2bb09eaa376d",
-      "last_seen": "2026-11-21T02:12:56Z"
+      "last_seen": "2026-12-24T02:11:39Z"
     }
   ],
   "resolved_defects": [
@@ -1030,7 +1030,7 @@
       "resolved_session": "b92dddf0-3e2b-4128-b1d1-674263c0706b"
     }
   ],
-  "content_fingerprint": "357cab407e1cff6740df891448a5a4b51299a9fbd898051aa55abcb785d0054d",
+  "content_fingerprint": "d57dbb173151510f356a65df001318d7ee1ca510f1c6449f628dff7b692c11aa",
   "pipeline_failures": [
     {
       "at": "2026-12-23T02:12:56Z",
