@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "session_id": "f8b978a9-5b25-4773-b80f-8293876e5968",
-  "session_count": 38,
-  "last_run_timestamp": "2026-12-25T02:12:19Z",
+  "session_id": "b58cf082-c10d-4f5e-8f6b-e40c50184e83",
+  "session_count": 39,
+  "last_run_timestamp": "2026-12-26T02:11:20Z",
   "scanned_file_hashes": {
     ".github/workflows/daily-agent-fleet.yml": "8f346dc15d9915b585a2120eb4a24204ac20c4965d4d797625ce70f4a513ab5c",
     ".github/workflows/send-product-alerts.yml": "57167f0d28e1a83712f8812662518b491ee5de305a7948223c2a09bf489b3b7a",
@@ -143,10 +143,10 @@
     "apps/usa-christmas-supplements/tsconfig.json": "2c34b7760b6f585b2a71d1945fac0d65b228c236065b4917bedfa4c7def9fb1c",
     "data/agent_drafts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "data/agent_queue.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "data/agent_state.json": "9f1116232fa93a2a52cb289696367bb8ddf8b5d79e5bc3cbb26aaea381e15023",
+    "data/agent_state.json": "86ad138a51d29c613884738adc9bd9ff0c839a8afbaabfe635ab10e6751fde8f",
     "data/cost_ledger.json": "a637463229069202649b39db680253078d5658381e04a8e01752e054faf18cb6",
-    "data/daily_featured.json": "6ee3e3cf325b5dc05d0c9f4721ecc8273e5b11fd701d72bad418f7d7d86f4d58",
-    "data/daily_visual_theme.json": "1ce98179b416ca8fd925ff8f32e688ae3dbd85a30a313e42e852638dd18a67d1",
+    "data/daily_featured.json": "52e12f772dff05ba694c6698ffc4d4bd25f3d18bcad6498d73d0287fa7c5ed8c",
+    "data/daily_visual_theme.json": "12e6891dac062387e1614fc93c47b6597f23491a0404b87e12af6ba588aabcc2",
     "data/legacy_stickers_catalog.json": "bccb440984d8867035106cfa8ba8011f278d9f950a491477bd0a612f10095d66",
     "data/product_candidate_drafts.json": "df04acd600c74a544efca444d7ea412e9370d4d01312d1cc47973cc59601201c",
     "data/sticker_drops.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
@@ -191,7 +191,7 @@
     "tsc": {
       "status": "FAIL",
       "detail": "3 project(s), 2 error(s)",
-      "timestamp": "2026-12-25T02:12:19Z"
+      "timestamp": "2026-12-26T02:11:20Z"
     },
     "prisma": {
       "status": "PASS",
@@ -275,7 +275,7 @@
       "status": "OPEN",
       "first_seen": "2026-11-21T02:12:56Z",
       "first_session": "487315bc-f01e-45a8-895e-2bb09eaa376d",
-      "last_seen": "2026-12-25T02:12:19Z"
+      "last_seen": "2026-12-26T02:11:20Z"
     },
     {
       "rule": "BUILD-UNRESOLVED-IMPORT",
@@ -309,7 +309,7 @@
       "status": "OPEN",
       "first_seen": "2026-11-21T02:12:56Z",
       "first_session": "487315bc-f01e-45a8-895e-2bb09eaa376d",
-      "last_seen": "2026-12-25T02:12:19Z"
+      "last_seen": "2026-12-26T02:11:20Z"
     },
     {
       "rule": "BUILD-UNRESOLVED-IMPORT",
@@ -1030,7 +1030,7 @@
       "resolved_session": "b92dddf0-3e2b-4128-b1d1-674263c0706b"
     }
   ],
-  "content_fingerprint": "77d654de8907227516abbeaf00c7b3effe282a17c28af8468b2b517c7b9aba8a",
+  "content_fingerprint": "42b82afa59f5d1e52d5ef1e216f07c5ce4a1e9dfe8280080cc0517f63038c21a",
   "pipeline_failures": [
     {
       "at": "2026-12-25T02:13:28Z",
