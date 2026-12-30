@@ -90,6 +90,7 @@ _Each run below stopped before promotion: `main` was left untouched and the agen
 
 | When (UTC) | Stage | Detail | Run |
 |---|---|---|---|
+| 2026-12-30T02:13:10Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/52660635403) |
 | 2026-12-29T02:19:21Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/52431877348) |
 | 2026-12-28T02:14:37Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/52207731877) |
 | 2026-12-27T02:13:13Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/52042633336) |
@@ -99,5 +100,4 @@ _Each run below stopped before promotion: `main` was left untouched and the agen
 | 2026-12-23T02:12:56Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/51225517097) |
 | 2026-12-22T02:13:16Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/50951483343) |
 | 2026-12-21T02:14:03Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/50712579428) |
-| 2026-12-20T02:12:32Z | `verify` | scripts/verify_zero_mistakes.mjs or a pre-merge test failed; no pull request was opened and main is left untouched. | [log](https://github.com/fjuza1/ai-agent/actions/runs/50568833770) |
 <!-- pipeline-gates:end -->
